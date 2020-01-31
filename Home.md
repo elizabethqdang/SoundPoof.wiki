@@ -1,8 +1,10 @@
 Welcome to the RachetPoof wiki!
 
-## RatchetPoof Design Wiki
+## RatchetPoof
 
 [RachetPoof Live Demo](https://ratchetpoof.herokuapp.com/)
+
+## Design
 
 * [MVP List](https://github.com/eqdang/RachetPoof/wiki/MVP-List)
 * [Database Schema](https://github.com/eqdang/RachetPoof/wiki/Databases-Schema)
