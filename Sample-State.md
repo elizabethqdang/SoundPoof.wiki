@@ -1,18 +1,20 @@
-Sample State
+
 
 entities: {
-        users: {
+
+      users: {
             0: {
                 id: 0,
                 email: "elizabethqdang@gmail.com",
                 username: "eqdang"
-      },
+                },
             1: {
                 id: 1,
                 email: "johnlthorne@yahoo.com",
                 username: "jthorne311",
-      },
+                },
         },
+
         tracks: {
             0: {
                 id: 0,
@@ -35,6 +37,7 @@ entities: {
                 uploader_id: 12
                 },
         },
+
         comments: {
             0: {
                 id: 0,
@@ -55,6 +58,7 @@ entities: {
                 body: "medium chill",
                 },
         },
+
         playlists: {
             0: {
                 id: 0,
@@ -69,12 +73,15 @@ entities: {
                 track_ids:[...]
                 },
         },
+
     ui: {
         loading: true / false,
   },
+
     errors: {
         login: ["Invalid username or password"],
         userForm: ["Email cannot be blank"]
   },
+
     session: { currentUserId: 7 }
 }
