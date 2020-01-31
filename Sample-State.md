@@ -11,7 +11,7 @@ entities: {
             1: {
                 id: 1,
                 email: "johnlthorne@yahoo.com",
-                username: "jthorne311",
+                username: "jthorne311"
                 },
         },
 
